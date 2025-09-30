@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, inicial-scale=1.0">
+  <title>Jogo Clicle no Quadrado</title>
+  <style>
+    body {
+      front-family: Arial, sans-serif;
+      text-align: center;
+      background: #222;
+      color: white;
+      margin: 0;
+      paddimg: 0;
+      height: 100vh;
+      overflow: hidden;
+    } 
+
+    h1 {
+      margin: 20px;
+      color: #00ff88;
+    }
+
+    #jogo {
+      position: relative;
+      width: 100%;
+      heidth:80vh;
+      border: 2px solid #00ff88;
+      margin: auto;
+      overflow: hidden;
+      background: #333;
+    }
+
+    #quadrado { 
+      posittion: absolute;
+      width: 50x;
+      heigth: 50px;
+      background: #ff4444;
+      border-radius: 8px;
+      cursor: pointer;
+      display: none;
+    }
+
+    #placar {
+      margin: 20px;
+      font-size: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background: #00ff88;
+      cursor: pointer;
+    }
+
+    button: hover {
+      background: #00cc66;
+    }
+  </style>
+</head>
+<body> 
+  <h1> Clicle no quadrado</h1>
+  <p id="placar">Pontuação: 0</p>
+  <button onclik="iniciarJogo()"> Iniciar Jogo</button>
+
+  <div id+"jogo">
+    <div id="quadradro"></div>
+  </div>
+
+  <script>
+    let pontos = 0;
+    let quadrado = document.getElementByid("quadrado");
+    let placar = document.getElementbyid("placar");
+    let jogo = document.getElementbyid("jogo");
+    let intervalo;
+    
+    function iniciarjogo() {
+      pontos = 0;
+      placar.textContent = "block";
+      
+
+
+
+
