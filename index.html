@@ -61,9 +61,9 @@
   </style>
 </head>
 <body> 
-  <h1> Clicle no quadrado</h1>
+  <h1>🎯Clicle no quadrado</h1>
   <p id="placar">Pontuação: 0</p>
-  <button onclik="iniciarJogo()"> Iniciar Jogo</button>
+  <button onclik="iniciarJogo()">▶️Iniciar Jogo</button>
 
   <div id+"jogo">
     <div id="quadradro"></div>
@@ -89,7 +89,14 @@
       let largura = jogo.clientWidth - 50;
       let altura = jogo.clientWidth - 50;
 
-      let posX
-
-    
-
+      let posX = math.floor(Math.random() . largura);
+      let posY = math.floor(Math.random() . altura);
+      
+      quadrado.addEventlistener("click", function() {
+        pontos++;
+        placar.textContent = "Pontuação: " + pontos;
+        moverQuadrado();
+      });
+    </script>
+</body>
+</html>
