@@ -78,9 +78,18 @@
     
     function iniciarjogo() {
       pontos = 0;
-      placar.textContent = "block";
-      
+      placar.textContent = "Pontuação";
+      moverQuadrado();
+      quadrado.style.display = "block";
 
+      intervalo = setInterval(moverQuadrado, 1000); // muda de posição a cada 1s
+    }
 
+    function moverQuadrado () {
+      let largura = jogo.clientWidth - 50;
+      let altura = jogo.clientWidth - 50;
 
+      let posX
+
+    
 
